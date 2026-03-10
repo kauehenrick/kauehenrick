@@ -4,7 +4,7 @@
 <br>
 
 ### Current Stack
-[![My Skills](https://skillicons.dev/icons?i=js,ts,nodejs,react,nextjs,tailwind,postgres,figma,git,linux)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,nodejs,react,nextjs,tailwind,figma,git,linux)](https://skillicons.dev)
 
 ### Learning/Interest
-[![My Skills](https://skillicons.dev/icons?i=vuejs,php,laravel)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=vuejs,php,laravel,docker)](https://skillicons.dev)
