@@ -1,10 +1,1 @@
-<div align="center">
-  <img height="75px" src="kaue-weber-logo.png" alt="logo">
-</div>
-<br>
-
-### Current Stack
-[![My Skills](https://skillicons.dev/icons?i=js,ts,nodejs,react,nextjs,tailwind,figma,git,linux)](https://skillicons.dev)
-
-### Learning/Interest
-[![My Skills](https://skillicons.dev/icons?i=vuejs,php,laravel,docker)](https://skillicons.dev)
+<div align="center"><img height="75px" src="kaue-weber-logo.png" alt="logo"><br><br><img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,laravel,postgres,react,nextjs,vuejs,docker,git,linux" alt="TypeScript, Node.js, NestJS, Laravel, PostgreSQL, React, Next.js, Vue, Docker, Git, Linux"></div>
